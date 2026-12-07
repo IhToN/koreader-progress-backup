@@ -1,0 +1,2 @@
+KERNEL=="eth*", ACTION=="add", RUN+="/usr/local/koreader-progress-backup/launch.sh"
+KERNEL=="wlan*", ACTION=="add", RUN+="/usr/local/koreader-progress-backup/launch.sh"
