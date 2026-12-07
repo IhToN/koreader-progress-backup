@@ -30,7 +30,7 @@ books are, as well as the ones KOReader keeps in its own directory.
 ## Installation
 
 - Connect the Kobo to a computer.
-- Copy `KoboRoot.tgz` to the `.kobo` directory of the device.
+- Download `KoboRoot.tgz` from the [latest release](https://github.com/IhToN/koreader-progress-backup/releases/latest) and copy it to the `.kobo` directory of the device.
 - Eject and unplug the device, and wait for the update to finish.
 - Connect the device to the Wi-Fi once, then to the computer again: the file
   `.adds/koreader-progress-backup/config` is now there. Edit it (see below).
